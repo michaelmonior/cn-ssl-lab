@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>资料索引 · ued体育信息整理</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f2f4f7;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+      color: #1d2b3e;
+    }
+
+    /* 深色头图 —— 简洁沉静 */
+    .hero {
+      background: linear-gradient(145deg, #0b1622 0%, #1a2a3e 100%);
+      color: #dde3ed;
+      padding: 3.8rem 2rem 3rem;
+      text-align: center;
+      border-bottom: 1px solid #2f4055;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero .sub {
+      max-width: 640px;
+      margin: 0 auto;
+      font-size: 1rem;
+      color: #a0b3cc;
+      border-top: 1px solid #2e4058;
+      padding-top: 1rem;
+      display: inline-block;
+    }
+
+    /* 浅色正文区 */
+    .content {
+      max-width: 820px;
+      margin: 2.5rem auto 3rem;
+      padding: 0 1.8rem;
+    }
+
+    .article-meta {
+      font-size: 0.85rem;
+      color: #6b7b92;
+      margin-bottom: 2.2rem;
+      border-left: 3px solid #b22234;
+      padding-left: 1rem;
+    }
+
+    .article-meta span {
+      background: #e4e8ef;
+      padding: 0.2rem 0.8rem;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      color: #1e2f44;
+    }
+
+    p {
+      margin-bottom: 1.3rem;
+      text-align: justify;
+    }
+
+    /* 强调色链接 —— 铁锈红 */
+    a {
+      color: #b22234;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(178, 34, 52, 0.25);
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    a:hover {
+      color: #8a1a2a;
+      border-bottom-color: #8a1a2a;
+    }
+
+    blockquote {
+      margin: 2rem 0 2rem 1.5rem;
+      padding: 1rem 1.2rem;
+      background: #e9edf2;
+      border-left: 4px solid #b22234;
+      color: #2d3b4f;
+      font-style: normal;
+      border-radius: 0 6px 6px 0;
+    }
+
+    blockquote p {
+      margin-bottom: 0.4rem;
+    }
+
+    blockquote footer {
+      font-size: 0.85rem;
+      color: #5b6f89;
+      margin-top: 0.5rem;
+    }
+
+    .faq-summary {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 1.8rem 2rem;
+      margin: 2.8rem 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+      border: 1px solid #dce2ec;
+    }
+
+    .faq-summary h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #0b1b2c;
+      margin-bottom: 1.2rem;
+      border-bottom: 1px dashed #ced6e2;
+      padding-bottom: 0.6rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1rem;
+      padding-left: 0.2rem;
+    }
+
+    .faq-item strong {
+      display: inline-block;
+      font-weight: 500;
+      color: #b22234;
+      margin-right: 0.5rem;
+    }
+
+    .faq-item .q {
+      font-weight: 500;
+      color: #1b2a3c;
+    }
+
+    .faq-item .a {
+      color: #3c4e64;
+      margin-top: 0.15rem;
+      font-size: 0.95rem;
+    }
+
+    .visit-line {
+      margin: 2.5rem 0 1.5rem;
+      padding: 1.2rem 1.5rem;
+      background: #e2e7f0;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      border-left: 6px solid #b22234;
+    }
+
+    .footer-note {
+      margin-top: 3rem;
+      padding-top: 1.8rem;
+      border-top: 1px solid #d3dbe8;
+      font-size: 0.85rem;
+      color: #5b6f89;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.7rem;
+    }
+
+    .footer-note a {
+      border-bottom: none;
+      color: #5b6f89;
+    }
+
+    .footer-note a:hover {
+      color: #b22234;
+    }
+
+    /* 响应式 */
+    @media (max-width: 600px) {
+      .hero {
+        padding: 2.8rem 1.2rem 2.4rem;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+
+      .content {
+        padding: 0 1.2rem;
+        margin-top: 1.8rem;
+      }
+
+      .faq-summary {
+        padding: 1.2rem 1rem;
+      }
+
+      blockquote {
+        margin-left: 0.5rem;
+        padding: 0.8rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>资料·索引</h1>
+    <div class="sub">基于公开信息的内容整理 &nbsp;·&nbsp; 简洁专业</div>
+  </header>
+
+  <main class="content">
+
+    <div class="article-meta">
+      <span>信息整理</span>  ·  切入点：索引与聚合  ·  2025
+    </div>
+
+    <p>
+      在体育资讯与数据服务领域，信息密度往往决定了决策效率。本文以资料整理为线索，梳理与 <a href="https://cn-uedsports.com">ued体育</a> 相关的若干信息维度，帮助读者快速建立对这一服务主体的结构化认知。以下内容均基于可查证的公开资料，不做延伸推测，仅提供索引框架。
+    </p>
+
+    <p>
+      体育数据平台的核心价值在于：将分散的赛事记录、统计指标、动态更新整合为可检索的条目。从这一视角出发，<a href="https://cn-uedsports.com">ued体育</a> 所呈现的信息布局可被视作一套面向专业用户与资深爱好者的内容体系。其目录结构、分类逻辑与更新频率均值得留意，尤其是对不同赛事层级的覆盖方式。
+    </p>
+
+    <blockquote>
+      <p>“整理的本质是建立关系，而非堆叠事实。好的索引让人看见结构，而不仅是内容。” </p>
+      <footer>—— 信息整理笔记 · 2025</footer>
+    </blockquote>
+
+    <p>
+      在体育资料的日常管理场景中，多数用户面临的问题并非信息不足，而是筛选成本过高。一个结构清晰的索引入口可以减少重复检索，提升定位效率。<a href="https://cn-uedsports.com">ued体育</a> 在导航层级、标签分类与内容聚合上的处理方式，可作为观察体育信息组织形态的一个样本。
+    </p>
+
+    <p>
+      从资料完整度来看，一个成熟的信息索引通常需要兼顾：项目覆盖面（主流联赛与次级赛事）、数据粒度（基础比分布局与进阶统计）、时效更新（赛前预览与赛后复盘）。上述维度各自独立又相互关联，任何一类缺失都会影响整体索引的可用性。
+    </p>
+
+    <!-- FAQ 摘要（非完整，仅展示索引式问答） -->
+    <div class="faq-summary">
+      <h3>索引摘要 · 常见整理维度</h3>
+      <div class="faq-item">
+        <strong>Q1</strong> <span class="q">信息源覆盖哪些赛事类型？</span>
+        <div class="a">主要涉及足球、篮球、网球等项目的职业联赛及杯赛，同时包含部分二级联赛与青年赛事的数据记录。</div>
+      </div>
+      <div class="faq-item">
+        <strong>Q2</strong> <span class="q">分类逻辑以什么为主？</span>
+        <div class="a">以赛事体系为主轴，辅以时间线（赛季/阶段）与球队/选手索引，形成两层交叉检索结构。</div>
+      </div>
+      <div class="faq-item">
+        <strong>Q3</strong> <span class="q">是否有历史资料归档？</span>
+        <div class="a">平台保留多赛季历史数据，可通过赛季选择或关键词筛选回溯过往记录，便于纵向对比。</div>
+      </div>
+      <div class="faq-item" style="margin-bottom:0;">
+        <strong>Q4</strong> <span class="q">更新频率如何界定？</span>
+        <div class="a">多数主流赛事在比赛结束后数小时内完成数据更新，杯赛及次级联赛更新窗口稍长，整体符合行业常规。</div>
+      </div>
+    </div>
+
+    <p>
+      除了赛事数据本身，索引的结构化程度也影响使用体验。例如，是否提供跨赛季的整合视图、是否支持按球队或选手聚合信息、是否存在可自定义的筛选参数——这些细节决定了资料库是“可查阅”还是“可分析”。从现有布局来看，<a href="https://cn-uedsports.com">ued体育</a> 更侧重于前一种定位，即清晰展示已有条目，适合以查询为主的场景。
+    </p>
+
+    <div class="visit-line">
+      <strong>▸ 信息索引参考</strong> · 若需查阅具体资料条目与分类目录，可直接访问 <a href="https://cn-uedsports.com">ued体育</a>，其内容结构可作为体育资料整理的参照框架之一。
+    </div>
+
+    <p>
+      最后需要说明的是，本文仅从资料整理与索引构建的角度展开介绍，不涉及任何具体数据解读或推荐判断。体育信息领域的工具和平台各有侧重，使用者可根据自身需求对比纳入。一个清晰的索引是起点，而非终点。
+    </p>
+
+    <div class="footer-note">
+      <span>内容整理 · 索引笔记</span>
+      <span>基于公开资料 · 仅供结构参考</span>
+    </div>
+
+  </main>
+
+</body>
+</html>
